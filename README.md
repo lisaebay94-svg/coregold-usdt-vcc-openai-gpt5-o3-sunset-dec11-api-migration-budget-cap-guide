@@ -58,7 +58,7 @@ OpenAI 开发者后台对绑卡发卡行校验非常严格。**CoreGold 提供�
 
 ---
 
-###<img width="1672" height="941" alt="13" src="https://github.com/user-attachments/assets/26bdf06c-2f54-4937-a9ef-0885058849b1" />
+<img width="1672" height="941" alt="13" src="https://github.com/user-attachments/assets/26bdf06c-2f54-4937-a9ef-0885058849b1" />
  🚀 立即注册充值 CoreGold，用限额虚拟卡安心完成 OpenAI 新模型迁移
 
 👉 **[点击前往 CoreGold 官方网站注册开卡](https://app.coregold.io/signup?invite_code=ADvlj9b)**
